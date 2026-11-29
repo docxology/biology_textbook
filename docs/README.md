@@ -5,6 +5,7 @@
 | Document | What it covers |
 | -------- | -------------- |
 | [Foundations reader](foundations_reader.md) | Selected history and evidence passages, historical timeline, PDF and HTML verification |
+| [Full manuscript source](manuscript/README.md) | Source map, chapter order and build commands |
 | [composable_authoring.md](composable_authoring.md) | **Stable IDs** (`sec:` / `fig:` / `eq:`), workflows (new chapter, figure, diagram, API), validation commands, test pointers |
 | [architecture.md](architecture.md) | Standalone ownership, read-only renderer dependency, src/ layout and manuscript–code contract |
 | [testing_guide.md](testing_guide.md) | Real-computation policy, isolation exceptions and coverage limits |
