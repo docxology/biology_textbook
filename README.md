@@ -1,5 +1,7 @@
 # Biology Textbook — *Introduction to Biology: A Generative Approach*
 
+**Publication:** Biology Textbook — *Introduction to Biology: A Generative Approach* — Daniel Ari Friedman. Archived on Zenodo: [10.5281/zenodo.20286478](https://doi.org/10.5281/zenodo.20286478) · [Cite this work](CITATION.cff)
+
 <p align="center">
   <a href="LICENSE"><img alt="License: Code Apache-2.0, text CC BY 4.0" src="https://img.shields.io/badge/license-code%20Apache--2.0%20%7C%20text%20CC%20BY%204.0-blue"></a>
   <img alt="Requires Python 3.11 or newer" src="https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white">
