@@ -8,7 +8,60 @@ Run from this project root after `uv sync --frozen --extra dev` and `npm --prefi
 
 Paths explicitly prefixed `src/`, `scripts/`, `tests/` or `output/` are repository-root paths. Manuscript-local `config.yaml`, `preamble.md`, unit slugs and appendix paths are relative to this directory; Markdown links are relative to this document.
 
-The [foundations reader](../foundations_reader.md) exports three selected passages from the canonical history chapter using the [reader configuration](reader/config.yaml). The full textbook retains its native build profile.
+The [foundations reader](../foundations_reader.md) exports three selected passages from the canonical history chapter using the [reader configuration](reader/config.yaml). The full textbook retains its native build profile. The
+[`MANUSCRIPT_STATUS.md`](MANUSCRIPT_STATUS.md) records the repo type, revision,
+scope, evidence, and configured publication decision.
+
+## Sections
+
+Numbering is assigned at render time from `config.yaml`; source files are
+semantic slugs, not numbered filenames. The list below is the configured render
+order.
+
+| Order | Section | Source |
+| --- | --- | --- |
+| Front matter | Cover, publishing page, contents, front matter, preface | generated cover/publishing page/ToC from `config.yaml`; `front_matter.md`; `preface.md` |
+| Unit 0 | Systems Science for Biology (4 chapters) | `unit_0/systems_science.md`, `complex_adaptive_systems.md`, `active_inference.md`, `history_philosophy_biology.md` |
+| Unit I | Chemistry of Life (4 chapters) | `unit_I/*.md` |
+| Unit II | The Cell (4 chapters) | `unit_II/*.md` |
+| Unit III | Energy and Metabolism (3 chapters) | `unit_III/*.md` |
+| Unit IV | Molecular Genetics (5 chapters) | `unit_IV/*.md` |
+| Unit V | Classical Genetics and Heredity (4 chapters) | `unit_V/*.md` |
+| Unit VI | Evolution (3 chapters) | `unit_VI/*.md` |
+| Unit VII | Microbiology (4 chapters) | `unit_VII/*.md` |
+| Unit VIII | Botany — Plant Biology (3 chapters) | `unit_VIII/*.md` |
+| Unit IX | Zoology and Systems Physiology (5 chapters) | `unit_IX/*.md` |
+| Unit X | Ecology (5 chapters) | `unit_X/*.md` |
+| Appendices | 44 labs and 44 question banks, configured per unit in `config.yaml` | `labs/<unit>/`, `questions/<unit>/` |
+| Appendices A–G | Curriculum map, instructor orchestration, mathematical review, units/constants, periodic table, glossary, index | `appendices/appendix_*.md`, `glossary.md` |
+| References | Natbib bibliography; the renderer generates the reference list | `references.bib` |
+
+The unit chapter counts total 44 body chapters. `config.yaml` is authoritative
+for order, inclusion, and appendix titles; `src/biology/toc.py` and
+`scripts/sync_curriculum_materials.py` generate the visible numbering and
+navigation.
+
+## Render
+
+Prerequisites: Python 3.11+, `uv`, and Node >= 22.13.0 with the pinned Mermaid
+CLI (`npm --prefix "$PWD" ci --ignore-scripts`; expose `node_modules/.bin` on
+`PATH`). The renderer needs a compatible read-only template library selected by
+`BIOLOGY_TEXTBOOK_TEMPLATE_ROOT` or a genuinely enclosing template checkout;
+invalid explicit selection fails.
+
+```bash
+# From the project root.
+uv sync --frozen --extra dev
+npm --prefix "$PWD" ci --ignore-scripts
+export PATH="$PWD/node_modules/.bin:$PATH"
+uv run --frozen --extra dev python scripts/render_textbook.py
+```
+
+The renderer validates the live configured manuscript, freshly stages the
+complete source tree under `output/manuscript/`, resolves strict inline Mermaid
+PNGs, and renders through Pandoc/LaTeX. The PDF and HTML outputs land under
+`output/`. See [`../pipeline_guide.md`](../pipeline_guide.md) for the stage list
+and the full publication gate.
 
 ## Quick reference
 
