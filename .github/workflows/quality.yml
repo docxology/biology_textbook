@@ -1,0 +1,65 @@
+# Fast quality gates for pull requests and pushes.
+#
+# The full publication proof (`scripts/audit_publication_readiness.py --check --full`)
+# also needs the read-only template library, Pandoc, XeLaTeX and a browser-backed
+# Mermaid CLI, so it stays a manual/local release step. This workflow enforces the
+# dependency, lint, type, claim-ledger, metadata and test gates that do not need
+# those external tools.
+name: Quality gates
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Install locked development dependencies
+        run: uv sync --locked --extra dev
+
+      - name: Verify lockfile matches pyproject.toml
+        run: uv lock --check
+
+      - name: Lint
+        run: uv run --frozen python -m ruff check src scripts tests --ignore E402
+
+      - name: Type check
+        run: uv run --frozen python -m mypy src scripts tests
+
+      - name: Current-claim ledger
+        run: uv run --frozen python scripts/audit_current_claims.py --check
+
+      - name: Textbook quality audit
+        run: uv run --frozen python scripts/audit_textbook_quality.py --check --max-advisories 0
+
+      - name: Assessment metadata
+        run: uv run --frozen python scripts/sync_assessment_metadata.py --check
+
+      - name: Mermaid alt text
+        run: uv run --frozen python scripts/add_mermaid_alt_text.py --check
+
+      - name: Tests with coverage gate
+        run: uv run --frozen python -m pytest tests --cov=src --cov-fail-under=90 --cov-report=term-missing

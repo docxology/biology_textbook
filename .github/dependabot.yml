@@ -4,8 +4,9 @@
 # directory when the tree tracks workflow files. Nothing is globbed; nothing inactive is
 # named. Archived paths are checked in every tree: no directory matching archive / archived /
 # deprecated / legacy / old / attic / `_archive` holds a manifest anywhere in this population.
-# Hosted CI cannot run here (private-partition billing lapse); the shape below is validated
-# locally against the tracked tree before merge.
+# The CI-equivalent fast gate lives in .github/workflows/quality.yml; GitHub Actions is
+# currently disabled for this repository, so run the README commands locally until it is
+# enabled. The shape below is validated locally against the tracked tree before merge.
 version: 2
 updates:
   - package-ecosystem: "pip"
@@ -18,4 +19,26 @@ updates:
     open-pull-requests-limit: 5
     groups:
       python:
+        patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "UTC"
+    open-pull-requests-limit: 5
+    groups:
+      npm-root:
+        patterns: ["*"]
+  - package-ecosystem: "npm"
+    directory: "/scripts/unit0_flowcharts"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "UTC"
+    open-pull-requests-limit: 5
+    groups:
+      npm-unit0-flowcharts:
         patterns: ["*"]

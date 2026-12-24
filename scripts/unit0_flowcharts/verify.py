@@ -1,9 +1,9 @@
 """Independently check the Mermaid subset used by the reviewed sources."""
 
-from collections import Counter
 import json
-from pathlib import Path
 import re
+from collections import Counter
+from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from PIL import Image
@@ -53,8 +53,8 @@ def verify_flowchart(path: Path) -> dict[str, int]:
             assert group is not None
             group = None
         elif line.startswith("style "):
-            _, name, style = line.split(" ", 2)
-            styles[name] = dict(part.split(":", 1) for part in style.split(","))
+            _, name, style_body = line.split(" ", 2)
+            styles[name] = dict(part.split(":", 1) for part in style_body.split(","))
         elif match := re.fullmatch(
             r'(.+?)\s+(-->|-\.->)\s*(?:\|(".*?"|[^|]+)\|\s*)?(.+)', line
         ):
@@ -135,11 +135,12 @@ def verify_flowchart(path: Path) -> dict[str, int]:
         assert (
             image.format == "PNG" and max(image.size) == 1600 and min(image.size) >= 100
         ), path
-        assert len(image.getcolors(1_000_000)) > 25, path
-        return dict(
-            nodes=len(nodes),
-            edges=sum(edges.values()),
-            groups=len(groups),
-            width=image.width,
-            height=image.height,
-        )
+        colors = image.getcolors(1_000_000)
+        assert colors is not None and len(colors) > 25, path
+        return {
+            "nodes": len(nodes),
+            "edges": sum(edges.values()),
+            "groups": len(groups),
+            "width": image.width,
+            "height": image.height,
+        }

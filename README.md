@@ -1,6 +1,6 @@
 # Biology Textbook — *Introduction to Biology: A Generative Approach*
 
-**Publication:** Biology Textbook — *Introduction to Biology: A Generative Approach* — Daniel Ari Friedman. Archived on Zenodo: [10.5281/zenodo.20286478](https://doi.org/10.5281/zenodo.20286478) · [Cite this work](CITATION.cff)
+**Publication:** Biology Textbook — *Introduction to Biology: A Generative Approach* — Daniel Ari Friedman. Prior release 1.0.0 identifier: [10.5281/zenodo.20286478](https://doi.org/10.5281/zenodo.20286478) (completed deposition not established; no new deposition claimed for edition 1.1) · [Cite this work](CITATION.cff)
 
 <p align="center">
   <a href="LICENSE"><img alt="License: Code Apache-2.0, text CC BY 4.0" src="https://img.shields.io/badge/license-code%20Apache--2.0%20%7C%20text%20CC%20BY%204.0-blue"></a>
@@ -16,7 +16,7 @@
 - [Student guide](docs/STUDENT_GUIDE.md) for reading and study strategies
 - [Foundations reader](docs/foundations_reader.md) for a selected history and evidence reading path with a bounded PDF and HTML check
 - [Documentation index](docs/README.md) and [authoring guide](docs/composable_authoring.md) for contributors
-- [Published 1.0.0 edition](https://doi.org/10.5281/zenodo.20286478) for the archived release
+- [Prior release 1.0.0 identifier](https://doi.org/10.5281/zenodo.20286478) (deposition status per release records; no new deposition claimed for edition 1.1)
 
 ## Abstract
 
@@ -55,6 +55,8 @@ minimum Python support is not itself proof of a tested multi-version matrix.
 - **Source quality:** `uv run --frozen --extra dev python scripts/audit_textbook_quality.py --check --max-advisories 0`
 - **Current-claim ledger:** `uv run --frozen --extra dev python scripts/audit_current_claims.py --check`
 - **Curated assessment metadata:** `uv run --frozen --extra dev python scripts/sync_assessment_metadata.py --check`
+
+CI: [`.github/workflows/quality.yml`](.github/workflows/quality.yml) runs the lockfile, lint, type, current-claim, quality, assessment and coverage gates on pull requests and pushes to `main`. GitHub Actions is currently disabled for this repository, so run the commands above locally until it is enabled; the full render/PDF proof remains a manual local step.
 
 Answer-generation commands cannot supply scientifically defensible keys: unsupported generated answers are refused without writing. Author and review question-specific answers and semantic mappings directly.
 
