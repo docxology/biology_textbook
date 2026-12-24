@@ -51,12 +51,17 @@ def require_manuscript_source(
     return path
 
 
+def _default_project_root(manuscript_root: Path) -> Path:
+    """Return the project that contains ``manuscript_root`` in the repository layout."""
+    return manuscript_root.absolute().parent.parent
+
+
 def manuscript_markdown_files(
     manuscript_root: Path | None = None, *, project_root: Path | None = None,
 ) -> list[Path]:
     """Discover all Markdown only after admitting the entire recursive tree."""
     root = MANUSCRIPT if manuscript_root is None else manuscript_root
-    project = PROJECT if manuscript_root is None and project_root is None else project_root
+    project = _default_project_root(root) if project_root is None else project_root
     require_manuscript_source(root, root, project_root=project)
     files: list[Path] = []
 
@@ -78,7 +83,9 @@ def manuscript_markdown_files(
 
 
 def load_manuscript_config() -> dict[str, object]:
-    config_path = require_manuscript_source(MANUSCRIPT / "config.yaml", MANUSCRIPT, project_root=PROJECT)
+    config_path = require_manuscript_source(
+        MANUSCRIPT / "config.yaml", MANUSCRIPT, project_root=_default_project_root(MANUSCRIPT)
+    )
     return yaml.safe_load(config_path.read_text(encoding="utf-8")) or {}
 
 
@@ -149,7 +156,9 @@ def configured_manuscript_surfaces() -> list[ManuscriptSurface]:
                     )
 
     for surface in surfaces:
-        require_manuscript_source(surface.path, MANUSCRIPT, project_root=PROJECT)
+        require_manuscript_source(
+            surface.path, MANUSCRIPT, project_root=_default_project_root(MANUSCRIPT)
+        )
     return surfaces
 
 
@@ -180,7 +189,9 @@ def configured_chapter_title_by_path() -> dict[Path, str]:
             if isinstance(filename, str) and isinstance(title, str):
                 titles[MANUSCRIPT / directory / filename] = title
     for path in titles:
-        require_manuscript_source(path, MANUSCRIPT, project_root=PROJECT)
+        require_manuscript_source(
+            path, MANUSCRIPT, project_root=_default_project_root(MANUSCRIPT)
+        )
     return titles
 
 

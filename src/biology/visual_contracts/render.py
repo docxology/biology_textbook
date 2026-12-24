@@ -11,9 +11,12 @@ from biology.visual_contracts_paths import OUTPUT_FIGURES, PROJECT_ROOT
 from textbook_paths import require_project_output_directory
 
 
-def render_inline_mermaid_assets(figures_root: Path = OUTPUT_FIGURES) -> list[Path]:
+def render_inline_mermaid_assets(
+    figures_root: Path = OUTPUT_FIGURES, *, project_root: Path | None = None,
+) -> list[Path]:
     """Render every inline Mermaid fence to ``figures_root/mermaid_inline``."""
-    output_dir = require_project_output_directory(PROJECT_ROOT, figures_root / "mermaid_inline")
+    root = PROJECT_ROOT if project_root is None else project_root
+    output_dir = require_project_output_directory(root, figures_root / "mermaid_inline")
     if shutil.which("mmdc") is None:
         raise RuntimeError("Mermaid CLI 'mmdc' is required to render inline Mermaid assets")
     ensure_import_paths()

@@ -116,7 +116,7 @@ def test_inline_publication_requires_real_cli(tmp_path: Path, monkeypatch: pytes
 
     monkeypatch.setenv("PATH", str(tmp_path / "empty-bin"))
     with pytest.raises(RuntimeError):
-        render_inline_mermaid_assets(tmp_path / "figures")
+        render_inline_mermaid_assets(tmp_path / "output" / "figures", project_root=tmp_path)
 
 
 @pytest.mark.parametrize("alt_repeats,caption_repeats", [(20, 1), (8, 12)])
