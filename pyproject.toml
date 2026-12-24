@@ -80,11 +80,15 @@ omit = [
     "**/biology/maintenance/further_reading.py",
     "**/biology/quality/publication_gate.py",
     "**/biology/pipeline/orphan_figures.py",
+    # Native PDF rendering requires the external template and Pandoc/XeLaTeX;
+    # exercised by the full publication gate, not the headless unit floor.
+    "**/biology/pipeline/rendering.py",
     "src/biology/maintenance/glossary_links.py",
     "src/biology/maintenance/chapter_shells.py",
     "src/biology/maintenance/further_reading.py",
     "src/biology/quality/publication_gate.py",
     "src/biology/pipeline/orphan_figures.py",
+    "src/biology/pipeline/rendering.py",
     "**/biology/answer_refinement/cli.py",
     "src/biology/answer_refinement/cli.py",
 ]

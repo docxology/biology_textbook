@@ -78,7 +78,7 @@ uv run python -m pytest tests/ -m "not slow"
 
 ## Coverage standards
 
-`pyproject.toml` enables branch measurement and sets `fail_under = 90` on the reported overall total, not independent line/branch floors or package minima. Its omit list excludes initializers, catalog/maintenance engines and selected helpers; inspect it when interpreting reports. Passing counts and coverage require fresh execution.
+`pyproject.toml` enables branch measurement and sets `fail_under = 90` on the reported overall total, not independent line/branch floors or package minima. Its omit list excludes initializers, catalog/maintenance engines, native-only PDF rendering (`biology/pipeline/rendering.py`, which requires the external template and Pandoc/XeLaTeX and is exercised by the full publication gate) and selected helpers; inspect it when interpreting reports. Passing counts and coverage require fresh execution.
 
 ```bash
 uv run --frozen --extra dev python -m pytest tests --cov=src --cov-fail-under=90 --cov-report=term-missing -q
