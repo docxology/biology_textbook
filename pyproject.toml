@@ -104,6 +104,10 @@ mypy_path = ["src", "typings"]
 explicit_package_bases = true
 
 [[tool.mypy.overrides]]
+module = "unit0_flowcharts"
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
 module = "yaml"
 ignore_missing_imports = true
 

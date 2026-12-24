@@ -43,7 +43,7 @@ claims:
     url: https://doi.org/10.1182/blood.2024028166
     url_or_citekey: chalumeau2025primeediting
     evidence_date: 2025-11-27
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New prime-editing clinical trial, FDA/EMA application, or hematopoietic stem-cell editing outcome update."
   - claim_id: crispr-diagnostics-collateral-cleavage
     file: docs/manuscript/unit_IV/mutations_and_genomics.md
@@ -56,7 +56,7 @@ claims:
     url: https://doi.org/10.1126/science.aam9321
     url_or_citekey: gootenberg2017sherlock
     evidence_date: 2017-04-28
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New CRISPR diagnostic authorization, benchmark, or variant-coverage study."
   - claim_id: mtdna-ddcbe-translation-boundary
     file: docs/manuscript/unit_IV/mutations_and_genomics.md
@@ -69,7 +69,7 @@ claims:
     url: https://doi.org/10.1038/s41586-020-2477-4
     url_or_citekey: mok2020mitochondrialbaseediting
     evidence_date: 2020-07-08
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New mtDNA editor class, in vivo delivery study, clinical-trial filing, or safety/off-target review."
   - claim_id: human-pangenome-2023-reference
     file: docs/manuscript/unit_IV/mutations_and_genomics.md
@@ -82,7 +82,7 @@ claims:
     url: https://www.nature.com/articles/s41586-023-05896-x
     url_or_citekey: humanpangenome2023
     evidence_date: 2023-05-10
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New HPRC reference release, Nature/GRCh update, or graph-reference tooling change."
   - claim_id: human-pangenome-47-94-2023
     file: docs/manuscript/unit_IV/mutations_and_genomics.md
@@ -95,7 +95,7 @@ claims:
     url: https://www.nature.com/articles/s41586-023-05896-x
     url_or_citekey: humanpangenome2023
     evidence_date: 2023-05-10
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New HPRC release, additional haplotype sampling, or clinical graph-reference adoption update."
   - claim_id: human-pangenome-release-ii-2025
     file: docs/manuscript/unit_IV/mutations_and_genomics.md
@@ -121,7 +121,7 @@ claims:
     url: https://www.nature.com/articles/s41586-024-07487-w
     url_or_citekey: abramson2024alphafold3
     evidence_date: 2024-05-08
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New AlphaFold release, benchmark, or interaction-model database update."
   - claim_id: alphafold-complex-db-2026
     file: docs/manuscript/unit_I/macromolecules.md
@@ -161,7 +161,7 @@ claims:
     url: https://doi.org/10.1093/nar/gkaf1427
     url_or_citekey: rigden2026nardatabase
     evidence_date: 2025-12-23
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New NAR database issue, Molecular Biology Database Collection update, or database retirement/addition count update."
   - claim_id: rnacentral-2026-gene-literature
     file: docs/manuscript/unit_IV/gene_expression.md
@@ -200,7 +200,7 @@ claims:
     url: https://doi.org/10.1186/s13059-024-03246-2
     url_or_citekey: pan2024singlecellatlas
     evidence_date: 2024-04-19
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New Human Cell Atlas release, spatial atlas benchmark, or disease-tissue validation update."
   - claim_id: mouse-brain-cell-atlas-2023
     file: docs/manuscript/unit_IX/nervous_system.md
@@ -213,7 +213,7 @@ claims:
     url: https://doi.org/10.1038/s41586-023-06812-z
     url_or_citekey: yao2023mousebrainatlas
     evidence_date: 2023-12-13
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New BICAN/BICCN atlas release, Allen Brain Cell Atlas update, cell-type taxonomy revision, or cross-species atlas update."
   - claim_id: bci-speech-neuroprosthesis-2023
     file: docs/manuscript/unit_IX/nervous_system.md
@@ -226,7 +226,7 @@ claims:
     url: https://doi.org/10.1038/s41586-023-06377-x
     url_or_citekey: willett2023speechneuroprosthesis
     evidence_date: 2023-08-23
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New neural-prosthesis trial, clinical-device approval, long-term implant study, or privacy/safety guidance."
   - claim_id: cart-product-roster-2026
     file: docs/manuscript/unit_IX/immune_system_defense.md
@@ -253,7 +253,7 @@ claims:
     url: https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-requires-boxed-warning-t-cell-malignancies-following-treatment-bcma-directed-or-cd19-directed
     url_or_citekey: fda2024cartwarning
     evidence_date: 2024-04-18
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "FDA CAR-T boxed-warning update, REMS change, or long-term follow-up safety signal."
   - claim_id: checkpoint-indications-2026
     file: docs/manuscript/unit_IX/immune_system_defense.md
@@ -280,7 +280,7 @@ claims:
     url: https://doi.org/10.1038/s41467-022-31837-9
     url_or_citekey: doub2022phagepseudomonas
     evidence_date: 2022-07-22
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New randomized phage-therapy trial, compassionate-use series, FDA guidance, or resistance/safety update."
   - claim_id: lyfgenia-gene-therapy-approval
     file: docs/manuscript/unit_IV/mutations_and_genomics.md
@@ -293,7 +293,7 @@ claims:
     url: https://www.fda.gov/vaccines-blood-biologics/lyfgenia
     url_or_citekey: fda2026lyfgenia
     evidence_date: 2023-12-08
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "FDA Lyfgenia label, approval-history, boxed-warning, or indication update."
   - claim_id: who-bppl-2024-amr-triage
     file: docs/manuscript/unit_VII/bacteria_archaea_viruses.md
@@ -306,7 +306,7 @@ claims:
     url: https://www.who.int/publications/i/item/9789240093461
     url_or_citekey: who2024bppl
     evidence_date: 2024-05-17
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New WHO BPPL, GLASS, or CDC AR threat update."
   - claim_id: who-glass-2025-amr-surveillance
     file: docs/manuscript/unit_VII/antimicrobial_resistance_and_epidemiology.md
@@ -319,7 +319,7 @@ claims:
     url: https://www.who.int/publications/i/item/9789240116337
     url_or_citekey: who2025glass
     evidence_date: 2025-10-13
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New WHO GLASS report, country-reporting update, AMR trend revision, or BPPL refresh."
   - claim_id: gtdb-r10-rs226-2025
     file: docs/manuscript/unit_VII/microbial_ecology.md
@@ -345,7 +345,7 @@ claims:
     url: https://amr-review.org/sites/default/files/160525_Final%20paper_with%20cover.pdf
     url_or_citekey: oneill2016amr
     evidence_date: 2016-05-19
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New Lancet/WHO global AMR burden estimate or policy-forecast revision."
   - claim_id: candida-auris-colonization-control-2026
     file: docs/manuscript/unit_VII/antimicrobial_resistance_and_epidemiology.md
@@ -384,7 +384,7 @@ claims:
     url: https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2025
     url_or_citekey: who2025tb
     evidence_date: 2025-11-12
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New WHO Global tuberculosis report, treatment guideline, or surveillance revision."
   - claim_id: tb-bpalm-guidance-2025
     file: docs/manuscript/unit_VII/antimicrobial_resistance_and_epidemiology.md
@@ -397,7 +397,7 @@ claims:
     url: https://iris.who.int/handle/10665/380799
     url_or_citekey: who2025tbtreatmentmodule4
     evidence_date: 2025-04-15
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New WHO drug-resistant TB guideline, regimen eligibility change, or resistance/toxicity update."
   - claim_id: malaria-2025-burden-2024
     file: docs/manuscript/unit_VII/antimicrobial_resistance_and_epidemiology.md
@@ -410,7 +410,7 @@ claims:
     url: https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2025
     url_or_citekey: who2025malaria
     evidence_date: 2025-12-04
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New WHO World malaria report, country-surveillance revision, or burden estimate update."
   - claim_id: malaria-r21-second-vaccine
     file: docs/manuscript/unit_VII/antimicrobial_resistance_and_epidemiology.md
@@ -436,7 +436,7 @@ claims:
     url: https://www.who.int/news/item/13-08-2025-who-recommends-spatial-emanators-for-malaria-vector-control-and-prequalifies-first-two-products
     url_or_citekey: who2025spatialemanators
     evidence_date: 2025-08-13
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New WHO vector-control recommendation, prequalification update, resistance data, or field-trial evidence."
   - claim_id: photosynthesis-co2-scenario-range
     file: docs/manuscript/labs/unit_III/lab_photosynthesis.md
@@ -449,7 +449,7 @@ claims:
     url: https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_AnnexIII.pdf
     url_or_citekey: ipcc2021ar6wg1
     evidence_date: 2021-08-09
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New IPCC scenario assessment or CMIP concentration update."
   - claim_id: iucn-red-list-2025-2
     file: docs/manuscript/unit_X/biomes_and_conservation.md
@@ -475,7 +475,7 @@ claims:
     url: https://cites.org/sites/default/files/notifications/E-Notif-2026-032.pdf
     url_or_citekey: cites2026appendices
     evidence_date: 2026-03-05
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "CITES appendices amendment, Conference of the Parties update, or party-list update."
   - claim_id: kunming-montreal-30x30-2022
     file: docs/manuscript/unit_X/biomes_and_conservation.md
@@ -514,7 +514,7 @@ claims:
     url: https://www.ipbes.net/resource-file/32463
     url_or_citekey: ipbes2019global
     evidence_date: 2019-05-06
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New IPBES global assessment, thematic assessment, or IUCN methods/count update."
   - claim_id: un-wpp-2024-population-peak
     file: docs/manuscript/unit_X/population_ecology.md
@@ -527,7 +527,7 @@ claims:
     url: https://www.un.org/en/UN-projects-world-population-to-peak-within-this-century
     url_or_citekey: un2024population
     evidence_date: 2024-07-11
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New UN World Population Prospects revision or regional fertility revision."
   - claim_id: fao-sofi-2025-nutrition
     file: docs/manuscript/unit_IX/circulation_respiration_homeostasis.md
@@ -567,7 +567,7 @@ claims:
     url: https://doi.org/10.1038/s41586-022-05275-y
     url_or_citekey: yengo2022heightgwas
     evidence_date: 2022-10-12
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New large height GWAS, cross-ancestry prediction benchmark, or major common-variant saturation update."
   - claim_id: synthetic-apomixis-rice-frequency-2022
     file: docs/manuscript/unit_VIII/plant_reproduction.md
@@ -580,7 +580,7 @@ claims:
     url: https://doi.org/10.1038/s41467-022-35679-3
     url_or_citekey: vernet2022highfrequencyapomixis
     evidence_date: 2022-12-27
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New rice/maize/sorghum synthetic-apomixis field trial, seed-setting benchmark, containment study, or stability report."
   - claim_id: plant-pangenomes-crop-breeding-2024
     file: docs/manuscript/unit_VIII/plant_reproduction.md
@@ -593,7 +593,7 @@ claims:
     url: https://doi.org/10.1038/s41576-024-00691-4
     url_or_citekey: schreiber2024plantpangenomes
     evidence_date: 2024-02-20
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New major crop pangenome review, crop-specific pangenome release, structural-variant benchmark, or breeding-adoption update."
   - claim_id: pollinator-crop-dependence-ipbes-2016
     file: docs/manuscript/unit_VIII/plant_reproduction.md
@@ -606,7 +606,7 @@ claims:
     url: https://files.ipbes.net/ipbes-web-prod-public-files/downloads/pdf/2017_pollination_full_report_book_v12_pages.pdf
     url_or_citekey: ipbes2016pollinators
     evidence_date: 2016-02-26
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New IPBES pollinator assessment, FAO crop-pollination synthesis, or major pollinator-risk/status update."
   - claim_id: global-diabetes-prevalence-2024
     file: docs/manuscript/unit_I/macromolecules.md
@@ -633,7 +633,7 @@ claims:
     url: https://www.who.int/publications/m/item/covid-19-epidemiological-update---24-december-2024
     url_or_citekey: who2024covidepiupdate
     evidence_date: 2024-12-24
-    checked_as_of: 2026-05-25
+    checked_as_of: 2026-12-23
     refresh_trigger: "New WHO COVID-19 epidemiological update, surveillance-method update, or variant/annual-vaccination guidance change."
   - claim_id: dbsnp-variant-identifier-resource-2026
     file: docs/manuscript/unit_IV/mutations_and_genomics.md

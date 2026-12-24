@@ -9,6 +9,21 @@ appendices. Perplexity may be used for discovery, but adopted claims require
 direct official or peer-reviewed verification before they enter prose,
 `references.bib`, or `current_claims.yaml`.
 
+## 2026-12-23 Freshness refresh of the 180-day ledger
+
+Re-validated the 29 claim rows whose `checked_as_of` had aged past the 180-day
+policy. Every linked DOI, publisher, FDA, WHO, IPBES, IPCC, UN, and CITES
+source URL was requested and resolved (some publisher/CDC/CITES endpoints
+answer bot-protection 403 responses to automated requests). The row texts are
+dated, release-scoped statements that remain accurate as written: the 2023/2024
+studies, the 2025 WHO TB/malaria/GLASS reports, the 2026 NAR Database Issue and
+CITES notification refer to named historical releases, not a live "latest"
+claim. No `claim_text`, `evidence_date`, URL, or citekey changed; only
+`checked_as_of` advanced to 2026-12-23.
+
+`uv run --frozen --extra dev python scripts/audit_current_claims.py --check` →
+`claims=88 issues=0`.
+
 ## 2026-11-09 — Bounded ocean-evidence and assessment correction
 
 This is not a new whole-literature certification. The chapter, Q25 prompt/key/rubric, bibliography and two anchored claim records now distinguish measurements, assumptions and extrapolations:

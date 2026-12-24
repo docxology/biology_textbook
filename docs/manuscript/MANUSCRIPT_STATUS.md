@@ -20,22 +20,23 @@ both are release candidates, not a published release.
 ## Scope
 
 This status covers the authored manuscript source under `docs/manuscript/`:
-front matter, Unit 0 plus Units I–X (44 body chapters), the 44 lab packets, the
-44 question banks, reference appendices A–G, preamble, and bibliography. It does
-not certify scientific accuracy, accessibility, or full-text citation
-verification. Those remain separate review and validation states.
+front matter, the systems prelude and the configured units (44 body chapters),
+the lab packets, the question banks, reference appendices A–G, preamble, and
+bibliography. It does not certify scientific accuracy, accessibility, or
+full-text citation verification. Those remain separate review and validation
+states.
 
 ## Sections
 
 Sections and ordering are defined in `config.yaml`; filenames are semantic
 slugs and numbering is assigned at render time. The configured order is front
-matter and preface, Unit 0, Units I–X, labs, question banks, reference
-appendices A–G, and references. See [`README.md`](README.md#sections).
+matter and preface, the systems prelude, the configured units, labs, question
+banks, reference appendices A–G, and references. See [`README.md`](README.md#sections).
 
 ## Evidence
 
 - Renderer: `scripts/render_textbook.py` (validates the live config, stages
-  `output/manuscript/`, and renders through the read-only template library).
+  `output/manuscript/`, and renders through the template library).
 - Source map and build prerequisites: [`README.md`](README.md) and
   [`../pipeline_guide.md`](../pipeline_guide.md).
 - Composition workflow and stable IDs: [`../composable_authoring.md`](../composable_authoring.md).
@@ -55,12 +56,12 @@ local render is not a remote publication receipt.
 - `docs/manuscript/reader/config.yaml` is a bounded foundations-reader export
   configuration, not a second full manuscript tree.
 - The repository has no root `manuscript/` duplicate. `docs/manuscript/` is the
-  only maintained manuscript source.
+  sole maintained manuscript source.
 
 ## Publication decision
 
 From `docs/manuscript/config.yaml`, `publication.doi` is empty and
 `doi_status` is "Not deposited for edition 1.1". The configured
-`prior_edition_doi` `10.5281/zenodo.20286478` identifies release 1.0.0 only. The
+`prior_edition_doi` `10.5281/zenodo.20286478` identifies the prior 1.0.0 release. The
 manuscript edition `1.1` and software `2.0.0` are unreleased. This file invents
 no venue, DOI, or new deposition.
