@@ -1,5 +1,12 @@
 # Changelog
 
+
+## [Unreleased]
+
+## [2.0.0] - 2026-12-26
+
+- Align repository metadata and docs with the docxology public-repository standard.
+
 ## Unreleased — software 2.0.0 / manuscript edition 1.1
 
 This is an unreleased breaking candidate. Local validation and artifact export are distinct from a remote tag/release or archival deposition; consult exact-source receipts rather than this changelog for current results. Historical release 1.0.0 notes list DOI 10.5281/zenodo.20286478 as reserved with manual deposition follow-up; neither that field nor the notes establish completed deposition. No new deposition is claimed. Text remains CC BY 4.0; code remains Apache-2.0.
