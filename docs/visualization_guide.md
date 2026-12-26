@@ -391,7 +391,7 @@ and an alt-text injection probe; this does not replace actual final-size inspect
 For reusable registered output, first generate strict PNGs, then reference the staging-relative asset:
 
 ```markdown
-![Glycolysis pathway with investment and payoff stages from glucose to pyruvate.](../figures/mermaid/glycolysis_pathway.png)
+![Glycolysis pathway with investment and payoff stages from glucose to pyruvate.](../output/figures/mermaid/glycolysis_pathway.png)
 ```
 
 ### Captioning conventions

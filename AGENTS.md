@@ -16,7 +16,7 @@ selected passages and accompanying timeline.
 
 Introductory biology textbook content is driven by **`docs/manuscript/config.yaml`**: unit ordering, chapter files, front matter, appendices (labs and question banks), and render metadata. Domain subpackages under `src/biology/` include `foundations/` alongside the nine traditional biology domains. Mermaid diagrams are declared in **`src/mermaid/diagram_specs.yaml`** and built via `src/mermaid/diagram_spec_loader.py`; matplotlib figures live in **`src/visualization/plots_*.py`** modules and register through `plots.py` → `ALL_FIGURE_GENERATORS`.
 
-Canonical ordering and filenames live in `config.yaml`: Unit 0 plus Units I–X, **44 core chapters**, 44 paper-based labs and 44 thirty-item banks. Source H1s, stable identifiers, reference types, authored assessments and generated-block ownership are defined in [the manuscript contract](docs/manuscript/AGENTS.md), not duplicated here.
+Canonical ordering and filenames live in `config.yaml`: Unit 0 plus Units I–X; the current chapter, lab, and question-bank inventory is derived from that configuration rather than copied here (verify with the publication/quality gate commands below). Source H1s, stable identifiers, reference types, authored assessments and generated-block ownership are defined in [the manuscript contract](docs/manuscript/AGENTS.md), not duplicated here.
 
 For current claims use `docs/manuscript/current_claims.yaml` and `scripts/audit_current_claims.py --check`. For reviewed item mappings and lab rubrics use `scripts/sync_assessment_metadata.py --check`; see [the pedagogy contract](docs/pedagogy_objectives_mapping.md).
 
@@ -77,7 +77,7 @@ CLI regression for byte/mtime/inode stability rather than success counters.
 
 ## Source layout and ownership
 
-- `src/biology/`: scientific models, metadata and maintenance packages; see [architecture](docs/architecture.md) and [API reference](docs/api_reference.md).
+- `src/biology/`: scientific models, metadata and maintenance packages; see [architecture](docs/architecture.md) and the [API index](docs/api/README.md).
 - `src/visualization/`: domain `plots_*.py` implementations, `plots.py` registry, public `__init__.py` facade and `cvd.py` palette.
 - `src/mermaid/`: registered specifications/factories and renderer. `.mmd` fallback is authoring output, never publication proof.
 - `scripts/`: project-local thin entry points; use the [pipeline guide](docs/pipeline_guide.md) for commands and output custody.

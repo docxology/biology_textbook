@@ -14,7 +14,7 @@
 | [manuscript_guide.md](manuscript_guide.md) | Writing conventions, auto-numbering, figures, equations, templates |
 | [manuscript/AGENTS.md](manuscript/AGENTS.md) | Canonical H1s, stable IDs, authored assessments and paired PDF typography settings |
 | [visualization_guide.md](visualization_guide.md) | Figure generation, Mermaid diagrams, matplotlib conventions, add-new-asset checklists |
-| [api_reference.md](api_reference.md) | Public API of `src/biology/` subpackages and manuscript utilities |
+| [api/README.md](api/README.md) | Canonical API index ([agent notes](api/AGENTS.md)); detailed reference in [api_reference.md](api_reference.md) |
 | [agent_instructions.md](agent_instructions.md) | Editorial standards (voice, vignettes, clinical boxes); defers to composable + manuscript AGENTS for numbering |
 | [publication_abstract.md](publication_abstract.md) | Two-paragraph Zenodo/GitHub/cover abstract (metadata only; not in PDF pipeline) |
 | [accessibility.md](accessibility.md) | `config.yaml` keys: advisory vs test/code enforcement; optional reader PDF profile; HTML/PDF limits |

@@ -11,7 +11,7 @@ Current task entries use the checkboxes above their dated completion summaries. 
 - [x] Broken relative link in scripts/README.md -> `../src/biology/curriculum.py` (module is a package, `curriculum/`). Fixed to the package path (2026-08-31).
 - [x] Broken relative links in docs/manuscript/{README,AGENTS}.md -> `../docs/...` should be `../...`. Fixed (2026-08-31).
 - [x] docs/manuscript/MANUSCRIPT_STATUS.md had a self-contradictory location parenthetical ("docs/manuscript/ ... legacy docs/manuscript/"). Reworded to the actual legacy fallback `manuscript/` (fixed 2026-08-31).
-- [ ] README/AGENTS hard-code volatile counts (36 scripts, 70 test modules, 360 bib entries, 225 glossary terms, 263 visual-manifest records, 42 figures, 24 diagrams, 197 inline fences). Each carries a verification command nearby, but treat them as "as of 2026-08-31, verified by <command>" and re-derive rather than edit-by-hand.
+- [x] README/AGENTS no longer hard-code volatile inventory counts; the remaining chapter/lab/bank claims point to `config.yaml` and the publication/quality verification command. Re-derive inventories from configured sources rather than editing prose (resolved 2026-12-25).
 
 ## Medium
 
