@@ -26,7 +26,7 @@ Quantitative teaching models live in domain Python packages, and figures/process
 
 Canonical copy for Zenodo and other metadata fields: [docs/publication_abstract.md](docs/publication_abstract.md).
 
-Manuscript-driven introductory biology (44 chapters across Units 0–X, 44 paper-based labs, 44 thirty-item banks) is paired with Python teaching models. Registered Mermaid diagrams require PNG output for publication. Matplotlib implementations live in `src/visualization/plots_*.py`, registered through `plots.py`.
+Manuscript-driven introductory biology (the configured chapter, lab, and thirty-item bank set declared in `docs/manuscript/config.yaml`) is paired with Python teaching models. Registered Mermaid diagrams require PNG output for publication. Matplotlib implementations live in `src/visualization/plots_*.py`, registered through `plots.py`.
 
 ## Status
 
@@ -93,7 +93,7 @@ Rendering also requires Pandoc, XeLaTeX and a working browser for Mermaid CLI **
 
 ## Manuscript structure
 
-Authoritative ordering: **`docs/manuscript/config.yaml`**. It defines Unit 0 (systems / complexity prelude), Units I – X (**44** core chapter files across unit directories), front matter, and optional appendices (`labs/`, `questions/`). Chapter numbers are assigned at render time; filenames are descriptive slugs.
+Authoritative ordering: **`docs/manuscript/config.yaml`**. It defines Unit 0 (systems / complexity prelude), Units I – X, front matter, and optional appendices (`labs/`, `questions/`); verify the current inventory with `uv run --frozen --extra dev python scripts/audit_publication_readiness.py --check`. Chapter numbers are assigned at render time; filenames are descriptive slugs.
 
 Supporting files in `docs/manuscript/`: `preamble.md` (keep layout/typography paired with `config.yaml`), `references.bib`, `glossary.md`, `front_matter.md`, and `preface.md`. Bibliography closure is a software invariant, not full-text verification of every cited claim.
 
