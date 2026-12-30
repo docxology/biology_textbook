@@ -1,4 +1,4 @@
-# Documentation index — compliance-biology_textbook
+# Documentation index — biology_textbook
 
 | Document | Purpose |
 | --- | --- |
