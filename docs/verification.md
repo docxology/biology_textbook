@@ -1,4 +1,4 @@
-# Verification — compliance-biology_textbook
+# Verification — biology_textbook
 
 Run these checks from a clean checkout:
 
